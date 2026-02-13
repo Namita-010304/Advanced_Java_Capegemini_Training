@@ -1,0 +1,14 @@
+# Eclipse / metadata
+.metadata/
+
+# Java
+*.class
+target/
+bin/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
