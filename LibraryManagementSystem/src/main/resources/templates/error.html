@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Error</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<h2>Something Went Wrong</h2>
+
+<p th:text="${errorMessage}" style="color:red"></p>
+
+<br>
+<a th:href="@{/dashboard}">Go to Dashboard</a>
+
+</body>
+</html>

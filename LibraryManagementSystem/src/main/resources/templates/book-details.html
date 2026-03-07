@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Book Details</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<h2>Book Details</h2>
+
+<p><strong>ID:</strong> <span th:text="${book.id}"></span></p>
+<p><strong>Title:</strong> <span th:text="${book.title}"></span></p>
+<p><strong>Author:</strong> <span th:text="${book.author}"></span></p>
+<p><strong>Price:</strong> <span th:text="${book.price}"></span></p>
+
+<br>
+<a th:href="@{/books/view}">Back to Book List</a>
+
+</body>
+</html>

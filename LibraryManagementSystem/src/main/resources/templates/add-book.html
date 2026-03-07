@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Book</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<h2>Add New Book</h2>
+
+<form th:action="@{/books/add}" th:object="${book}" method="post">
+
+    <label>ID:</label>
+    <input type="number" th:field="*{id}" />
+    <br><br>
+
+    <label>Title:</label>
+    <input type="text" th:field="*{title}" />
+    <p th:errors="*{title}" style="color:red"></p>
+    <br>
+
+    <label>Author:</label>
+    <input type="text" th:field="*{author}" />
+    <p th:errors="*{author}" style="color:red"></p>
+    <br>
+
+    <label>Price:</label>
+    <input type="number" step="0.01" th:field="*{price}" />
+    <p th:errors="*{price}" style="color:red"></p>
+    <br><br>
+
+    <button type="submit">Add Book</button>
+
+</form>
+
+<br>
+<a th:href="@{/dashboard}">Back to Dashboard</a>
+
+</body>
+</html>

@@ -92,7 +92,7 @@ public class App {
 	                default :  System.out.println("Invalid choice. Try again.");
 	            }
 
-	        }
+	        } 
 	    }
 
 
@@ -196,9 +196,9 @@ public class App {
 	        }
 	    }
 
-	    // DELETE
-	    private static void deleteStudentById(SessionFactory factory, Long id) {
-	        Session session = factory.openSession();
+	    // DELETE    
+	    private static void deleteStudentById(SessionFactory factory, Long id) { 
+	        Session session = factory.openSession(); 
 	        Transaction tx = session.beginTransaction();
 
 	        try {
